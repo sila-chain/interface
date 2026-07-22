@@ -1,0 +1,55 @@
+{
+  "name": "@sila-chain/interface",
+  "version": "3.1.0",
+  "description": "The interface implemented by a libp2p node",
+  "license": "Apache-2.0 OR MIT",
+  "homepage": "https://github.com/sila-chain/interface#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sila-chain/interface.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sila-chain/interface/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "keywords": [
+    "interface",
+    "libp2p"
+  ],
+  "type": "module",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "src",
+    "dist",
+    "!dist/test",
+    "!**/*.tsbuildinfo"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "scripts": {
+    "clean": "aegir clean",
+    "lint": "aegir lint",
+    "dep-check": "aegir dep-check",
+    "doc-check": "aegir doc-check",
+    "build": "aegir build"
+  },
+  "dependencies": {
+    "main-event": "^1.0.1",
+    "multiformats": "^13.4.0",
+    "progress-events": "^1.0.1",
+    "uint8arraylist": "^2.4.8",
+    "@sila-chain/dns": "1.0.6",
+    "@sila-chain/multiaddr": "13.0.1"
+  },
+  "devDependencies": {
+    "aegir": "^47.0.22"
+  },
+  "sideEffects": false
+}
